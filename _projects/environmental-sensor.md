@@ -1,5 +1,5 @@
 ---
-sequence_id: 6
+sequence_id: 0
 category: Engineering
 title: Environmental Sensor
 link: https://github.com/kunal-aki/environmental-sensor
